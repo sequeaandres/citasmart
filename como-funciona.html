@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cómo funciona | CitaSmart</title><meta name="description" content="Agenda, lista de espera y recordatorios para consultorios. Demostración académica de CitaSmart.">
+<link rel="stylesheet" href="style.css"><script src="demo.js" defer></script></head>
+<body><a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top"><div class="wrap top-inner"><a class="brand" href="index.html"><span class="brand-icon" aria-hidden="true">+</span>CitaSmart</a>
+<nav aria-label="Menú principal"><a href="index.html">Inicio</a><a href="servicios.html">Servicios</a><a href="como-funciona.html" aria-current="page">Cómo funciona</a><a href="contacto.html">Contacto</a></nav></div></header>
+<main id="contenido">
+<section class="wrap page-intro"><h1>Cómo funciona</h1><p>Prueba qué pasaría en la agenda si un paciente confirma o cancela desde un recordatorio.</p></section>
+<section class="wrap demo" aria-label="Simulación de un recordatorio">
+  <article class="conversation">
+    <div class="conversation-title"><span class="brand-icon" aria-hidden="true">+</span><div><h2>Consultorio dental</h2><p>Conversación de ejemplo</p></div></div>
+    <div class="chat-body">
+      <div class="bubble inbound">Hola. Te recordamos tu cita de valoración a las <b>10:00 a. m.</b> Responde 1 para confirmar o 2 para cancelar.</div>
+      <div class="bubble outbound" data-reply hidden></div>
+    </div>
+    <div class="chat-controls"><button type="button" data-action="confirm">1. Confirmar</button><button type="button" data-action="cancel">2. Cancelar</button></div>
+  </article>
+  <article class="demo-status">
+    <h2>Así queda la agenda</h2>
+    <p>10:00 a. m. · Valoración inicial</p>
+    <div class="status-card" aria-live="polite" aria-atomic="true"><span class="tag pending" data-status>Pendiente</span><p data-description>La cita sigue reservada mientras llega la respuesta.</p></div>
+    <button type="button" class="reset" data-action="reset">Reiniciar simulación</button>
+    <p class="demo-note">Esta prueba usa datos ficticios. Las respuestas se muestran en esta página.</p>
+  </article>
+</section><div class="wrap page-actions"><a class="button secondary" href="contacto.html">Ver preguntas frecuentes</a></div></main>
+<footer><div class="wrap footer-inner"><a class="brand" href="index.html"><span class="brand-icon" aria-hidden="true">+</span>CitaSmart</a><p>Demostración académica del SENA</p></div></footer>
+</body></html>
